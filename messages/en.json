@@ -1,0 +1,71 @@
+{
+  "brand": "SIGN SALON",
+  "tagline": "If my hair is good, I’m good",
+  "hero": {
+    "book": "Book Now",
+    "whatsapp": "WhatsApp",
+    "lite": "Lite Mode",
+    "full": "Full Experience"
+  },
+  "about": {
+    "title": "About",
+    "body1": "At SIGN, beauty is not rushed.",
+    "body2": "It is shaped, refined, and perfected with intention.",
+    "body3": "Every strand, every detail, every touch matters."
+  },
+  "services": {
+    "title": "Services",
+    "searchPlaceholder": "Search services",
+    "allCategories": "All categories",
+    "add": "Add to booking",
+    "added": "Added",
+    "empty": "No services match your search."
+  },
+  "gallery": {
+    "title": "Gallery",
+    "caption": "A curated view of SIGN moments."
+  },
+  "booking": {
+    "title": "Booking",
+    "stepCategory": "Choose category",
+    "stepService": "Choose service",
+    "stepDate": "Choose date",
+    "stepTime": "Choose time slot",
+    "addAnother": "Add another service",
+    "emptyCart": "No services selected yet.",
+    "remove": "Remove",
+    "totalDuration": "Total duration",
+    "totalPrice": "Total price",
+    "manage": "Manage booking",
+    "name": "Name",
+    "phone": "Phone",
+    "confirm": "Confirm Appointment",
+    "loadingSlots": "Checking availability...",
+    "emptySlots": "No slots available for this date.",
+    "success": "Your appointment is reserved. We look forward to welcoming you.",
+    "error": "We could not complete your booking. Please try again.",
+    "selected": "Selected"
+  },
+  "contact": {
+    "title": "Hours, Location & Contact",
+    "subtitle": "Visit SIGN SALON in Jabriya, Kuwait.",
+    "hoursTitle": "Salon Hours",
+    "hoursNormal": "Normal Hours",
+    "hoursRamadan": "Ramadan Hours",
+    "normalHours": "Normal Hours",
+    "ramadanHours": "Ramadan Hours",
+    "ramadanBadge": "Ramadan Active",
+    "location": "Open in Maps",
+    "maps": "Location",
+    "addressLine": "Jabriya, Street 8, Block 3B — Kuwait",
+    "openMaps": "Open in Google Maps",
+    "call": "Call",
+    "copyPhone": "Copy Phone",
+    "whatsapp": "WhatsApp",
+    "instagram": "Instagram",
+    "tiktok": "TikTok"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}
